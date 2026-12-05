@@ -1,0 +1,20 @@
+{
+  "name": "matplotlib_scalebar",
+  "package": "matplotlib-scalebar",
+  "version": "1.0.0",
+  "title": "مكتبة matplotlib_scalebar — مكتبة matplotlib_scalebar للغة APL للغة APL",
+  "description": "مكتبة matplotlib_scalebar للغة APL. كلمات عربية للغة APL تلف حزمة matplotlib_scalebar.",
+  "entry": "matplotlib_scalebar_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "matplotlib-scalebar"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "matplotlib_scalebar"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-matplotlib_scalebar"
+}
